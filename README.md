@@ -4,6 +4,7 @@ Fresh Next.js 16 / React 19 / TypeScript project, designed for a **separate Verc
 
 ## Included test scope
 
+<<<<<<< HEAD
 - Public landing page with responsive header, service highlights, enquiry form, weekly pamphlet showcase, embedded Google Map, directions link, contact section and Admin Login link.
 - Floating DIYU chatbot UI with sample responses. It is deliberately labelled as a demo and is **not connected to the live Emergent LLM service**.
 - Protected Admin Login using the existing server-side session implementation and environment-configured credentials.
@@ -13,6 +14,17 @@ Fresh Next.js 16 / React 19 / TypeScript project, designed for a **separate Verc
 ## Important test-build limitations
 
 This is a UI/flow test build, not a production data migration. Admin demo records are stored in browser localStorage. Price-list file uploads use the protected upload API and Vercel Blob; connect a Blob store to the Vercel project (or set `BLOB_READ_WRITE_TOKEN`) to enable actual file storage. Uploaded file metadata is also shown in the browser demo. Pamphlet uploads still store the selected filename only. The sample Alto fitments and prices are illustrative and must not be used to sell or confirm vehicle compatibility. Enquiry submission shows a demo confirmation and is not sent to the existing Leads CRM. DIYU returns scripted sample answers, not AI answers. The production build must connect the original verified fitment/price-list datasets, secure file storage, live lead endpoint, and the original chatbot backend before domain cutover.
+=======
+- Public landing page with responsive header, service highlights, enquiry form, weekly pamphlet showcase, contact section and Admin Login link.
+- Floating DIYU chatbot UI with sample responses. It is deliberately labelled as a demo and is **not connected to the live Emergent LLM service**.
+- Protected Admin Login using the existing server-side session implementation and environment-configured credentials.
+- Three admin sections: Price List Management, Vehicle-wise Tyre Search, and Pamphlet Management.
+- Sample price/fitment/pamphlet data for demonstration.
+
+## Important test-build limitations
+
+This is a UI/flow test build, not a production data migration. Admin records are stored in browser localStorage; uploaded pamphlets store the selected filename only. The sample Alto fitments and prices are illustrative and must not be used to sell or confirm vehicle compatibility. Enquiry submission shows a demo confirmation and is not sent to the existing Leads CRM. DIYU returns scripted sample answers, not AI answers. The production build must connect the original verified fitment/price-list datasets, secure file storage, live lead endpoint, and the original chatbot backend before domain cutover.
+>>>>>>> 2fc5904745422f22f8452b0d5466b4f86379f5f1
 
 ## Deploy to Vercel
 
@@ -23,9 +35,14 @@ This is a UI/flow test build, not a production data migration. Admin demo record
    - `ADMIN_USERNAME` — e.g. `admin`
    - `ADMIN_PASSWORD` — a strong unique test password (plain text supported by this starter; bcrypt hash supported too)
    - `AUTH_SECRET` — a long random secret (32+ characters)
+<<<<<<< HEAD
 6. In Vercel Storage, create and connect a **Blob** store to this project to enable actual price-list file uploads. Alternatively, configure `BLOB_READ_WRITE_TOKEN`.
 5. Deploy. Open the test deployment URL. Public landing page is `/`; admin login is `/login`; admin workspace is `/admin`.
 7. Do **not** add `sreelaxmiautomobiles.com` as a domain for this test deployment. Keep the production domain and current DNS untouched.
+=======
+5. Deploy. Open the test deployment URL. Public landing page is `/`; admin login is `/login`; admin workspace is `/admin`.
+6. Do **not** add `sreelaxmiautomobiles.com` as a domain for this test deployment. Keep the production domain and current DNS untouched.
+>>>>>>> 2fc5904745422f22f8452b0d5466b4f86379f5f1
 
 Example local environment file: copy `.env.example` to `.env.local`, then replace all placeholder secrets. Never commit `.env.local`.
 
